@@ -40,6 +40,6 @@
 
 i like mc ok bye 
 <img width="1861" height="919" alt="image" src="https://github.com/user-attachments/assets/a1eeb426-6e7a-4b9c-a149-2098eb5013e5" />
-*screenshot by [fleet](https://github.com/ILoveFleetway)*
+*screenshot by [fleet](https://github.com/ILoveFleetway)*  ♡
 
  </details>
