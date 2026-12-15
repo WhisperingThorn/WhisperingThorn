@@ -1,12 +1,11 @@
 
 <img 
  src="https://file.garden/aqeWuxCzjGHo2v40/Untitled493.png" width="300" align="left">
- 
+  
  <details>
     <summary></summary>
   
 
-  
  **About Me**
   
   * I tend to sit away from crowds (even close friends) since I only have the courage to sit directly with people I deeply trust. Still, I’d be happy to make new friends, so please feel free to approach me first!
@@ -17,6 +16,7 @@
   [新book](https://whisperingthorn.atabook.org/) and [prns.cc](https://pronouns.cc/@WhisperingThorn)
 
 ---
+
 
  **Interact (INT)**
 
