@@ -1,9 +1,11 @@
 
 <img 
- src="https://file.garden/aqeWuxCzjGHo2v40/Untitled489_20261121164337.png" width="300" align="left">
+ src="https://file.garden/aqeWuxCzjGHo2v40/Untitled493.png" width="300" align="left">
  
  <details>
     <summary></summary>
+  
+
   
  **About Me**
   
@@ -12,7 +14,8 @@
 * Where to find me? Sometimes hanging out with friends and family, mostly above the **Sonic area** or by the **protree** with [Val](https://github.com/Valmpyre)
 * More info in my [strawpage](https://whisperingthorn.straw.page)
 * feel free to also check out my 
-[新book](https://whisperingthorn.atabook.org/) and [prns.cc](https://pronouns.cc/@WhisperingThorn)
+  [新book](https://whisperingthorn.atabook.org/) and [prns.cc](https://pronouns.cc/@WhisperingThorn)
+
 ---
 
  **Interact (INT)**
@@ -41,5 +44,6 @@
 i like mc ok bye 
 <img width="1861" height="919" alt="image" src="https://github.com/user-attachments/assets/a1eeb426-6e7a-4b9c-a149-2098eb5013e5" />
 *screenshot by [fleet](https://github.com/ILoveFleetway)*  ♡
+
 
  </details>
