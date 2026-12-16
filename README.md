@@ -11,7 +11,7 @@
   * I tend to sit away from crowds (even close friends) since I only have the courage to sit directly with people I deeply trust. Still, I’d be happy to make new friends, so please feel free to approach me first!
 *  I’m off-tab playing other games most of the time since things can get quiet, though I check back in occasionally. Feel free to whisper or boop to get my attention.
 * Where to find me? Sometimes hanging out with friends and family, mostly above the **Sonic area** or in the **bakery** with [Fleet](https://github.com/ILoveFleetway)
-* More info in my [strawpage](https://whisperingthorn.straw.page) <- outdated so some info's are not true a little 
+* More info in my [strawpage](https://whisperingthorn.straw.page) <- outdated so some info's are not true a little. ( i'm making a new one soon.. just lazy asf now )
 * feel free to also check out my 
   [新book](https://whisperingthorn.atabook.org/) and [prns.cc](https://pronouns.cc/@WhisperingThorn)
 
